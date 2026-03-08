@@ -104,6 +104,56 @@
     </div>
   </div>
 
+  <!-- 마케팅 정보 고정 섹션 -->
+  {#if !isLoading && suggestedTitles.length > 0}
+    <div class="p-4 border-b border-border-light bg-gradient-to-r from-purple-50 to-pink-50">
+      <div class="bg-white border border-purple-200 rounded-xl p-4 space-y-3 shadow-sm">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center space-x-2">
+            <span class="material-icons text-purple-600 text-lg">campaign</span>
+            <h3 class="font-semibold text-sm text-gray-800">어그로 끄는 제목 & 태그</h3>
+          </div>
+          <button
+            onclick={handleCopyMarketing}
+            class="flex items-center space-x-1 text-xs text-purple-600 hover:text-purple-800 transition-colors px-2 py-1 rounded-lg border border-purple-200 hover:border-purple-400 bg-white"
+          >
+            <span class="material-icons text-sm">{copiedMarketing ? 'check' : 'content_copy'}</span>
+            <span>{copiedMarketing ? '복사됨' : '복사'}</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <!-- 제목 -->
+          <div class="space-y-2">
+            <p class="text-xs font-bold text-purple-700 uppercase tracking-wide flex items-center">
+              <span class="material-icons text-sm mr-1">title</span>
+              조회수 폭발 제목 3가지
+            </p>
+            <ol class="space-y-1.5">
+              {#each suggestedTitles.slice(0, 3) as title, i}
+                <li class="text-sm text-gray-800 flex items-start space-x-2 bg-purple-50 rounded-lg p-2 border border-purple-100">
+                  <span class="text-purple-600 font-bold min-w-[1.2rem] text-sm">{i + 1}.</span>
+                  <span class="font-medium">{title}</span>
+                </li>
+              {/each}
+            </ol>
+          </div>
+
+          <!-- 태그 -->
+          <div class="space-y-2 md:col-span-2">
+            <p class="text-xs font-bold text-purple-700 uppercase tracking-wide flex items-center">
+              <span class="material-icons text-sm mr-1">tag</span>
+              관련 태그 20개
+            </p>
+            <div class="bg-gray-50 rounded-lg p-2.5 border border-gray-200">
+              <p class="text-sm text-gray-800 leading-relaxed">{hashtags.slice(0, 20).join(', ')}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  {/if}
+
   <!-- 스크롤 영역 -->
   <div class="flex-grow p-4 overflow-y-auto space-y-6 bg-gray-50/50">
     {#if isLoading}
@@ -134,46 +184,6 @@
       </div>
     {/if}
 
-    {#if !isLoading && suggestedTitles.length > 0}
-      <div class="bg-white border border-border-light rounded-xl p-4 space-y-3">
-        <div class="flex items-center justify-between">
-          <div class="flex items-center space-x-2">
-            <span class="material-icons text-primary text-lg">campaign</span>
-            <h3 class="font-semibold text-sm">마케팅 정보</h3>
-          </div>
-          <button
-            onclick={handleCopyMarketing}
-            class="flex items-center space-x-1 text-xs text-text-muted-light hover:text-primary transition-colors px-2 py-1 rounded-lg border border-transparent hover:border-border-light"
-          >
-            <span class="material-icons text-sm">{copiedMarketing ? 'check' : 'content_copy'}</span>
-            <span>{copiedMarketing ? '복사됨' : '전체 복사'}</span>
-          </button>
-        </div>
-
-        <div>
-          <p class="text-xs font-semibold text-text-muted-light uppercase tracking-wide mb-1.5">어그로 끄는 제목</p>
-          <ol class="space-y-1">
-            {#each suggestedTitles as title, i}
-              <li class="text-sm text-text-main-light flex items-start space-x-2">
-                <span class="text-primary font-bold min-w-[1rem]">{i + 1}.</span>
-                <span>{title}</span>
-              </li>
-            {/each}
-          </ol>
-        </div>
-
-        <div>
-          <p class="text-xs font-semibold text-text-muted-light uppercase tracking-wide mb-1.5">태그</p>
-          <p class="text-sm text-text-main-light leading-relaxed">{hashtags.join(', ')}</p>
-        </div>
-
-        <div>
-          <p class="text-xs font-semibold text-text-muted-light uppercase tracking-wide mb-1.5">SEO 끝내주는 설명</p>
-          <p class="text-sm text-text-main-light leading-relaxed">{seoDescription}</p>
-        </div>
-      </div>
-    {/if}
-
     {#each scenes as scene, index (scene.id)}
       <SceneCard
         {scene}
@@ -182,16 +192,5 @@
         onUpdate={onUpdateScene}
       />
     {/each}
-
-    <!-- 장면 추가 버튼 -->
-    {#if !isLoading}
-      <button
-        onclick={onAddScene}
-        class="w-full py-4 border-2 border-dashed border-border-light rounded-xl text-text-muted-light hover:text-primary hover:border-primary hover:bg-primary/5 transition-all flex flex-col items-center justify-center font-medium"
-      >
-        <span class="material-icons mb-1">add_circle_outline</span>
-        수동으로 장면 추가하기
-      </button>
-    {/if}
   </div>
 </section>

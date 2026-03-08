@@ -143,8 +143,8 @@
     },
     {
       "path": "src/lib/components/LeftPanel.svelte",
-      "accessCount": 10,
-      "lastAccessed": 1772902510839,
+      "accessCount": 11,
+      "lastAccessed": 1772957270497,
       "type": "file"
     },
     {
@@ -208,15 +208,15 @@
       "type": "file"
     },
     {
-      "path": "app/api/analyze/route.ts",
-      "accessCount": 4,
-      "lastAccessed": 1772902134751,
+      "path": "src/routes/+page.svelte",
+      "accessCount": 5,
+      "lastAccessed": 1772957270444,
       "type": "file"
     },
     {
-      "path": "src/routes/+page.svelte",
+      "path": "app/api/analyze/route.ts",
       "accessCount": 4,
-      "lastAccessed": 1772902442210,
+      "lastAccessed": 1772902134751,
       "type": "file"
     },
     {
@@ -247,6 +247,12 @@
       "path": "src/lib/components/SceneCard.svelte",
       "accessCount": 3,
       "lastAccessed": 1772902435115,
+      "type": "file"
+    },
+    {
+      "path": "src/lib/components/RightPanel.svelte",
+      "accessCount": 3,
+      "lastAccessed": 1772957294099,
       "type": "file"
     },
     {
@@ -301,12 +307,6 @@
       "path": "src/lib/utils.ts",
       "accessCount": 1,
       "lastAccessed": 1772902333284,
-      "type": "file"
-    },
-    {
-      "path": "src/lib/components/RightPanel.svelte",
-      "accessCount": 1,
-      "lastAccessed": 1772902364902,
       "type": "file"
     },
     {
