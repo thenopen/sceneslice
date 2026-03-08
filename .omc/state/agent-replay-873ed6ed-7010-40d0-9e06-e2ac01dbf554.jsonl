@@ -1,0 +1,10 @@
+{"t":0,"agent":"system","event":"keyword_detected","keyword":"ralplan"}
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"oh-my-claudecode:ralplan"}
+{"t":0,"agent":"a915821","agent_type":"explore","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a915821","agent_type":"explore","event":"agent_stop","success":true,"duration_ms":72015}
+{"t":0,"agent":"a992b29","agent_type":"planner","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a992b29","agent_type":"planner","event":"agent_stop","success":true,"duration_ms":41933}
+{"t":0,"agent":"a99805d","agent_type":"architect","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a99805d","agent_type":"architect","event":"agent_stop","success":true,"duration_ms":58274}
+{"t":0,"agent":"a1b3390","agent_type":"critic","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a1b3390","agent_type":"critic","event":"agent_stop","success":true,"duration_ms":48909}

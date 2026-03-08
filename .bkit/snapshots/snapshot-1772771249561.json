@@ -1,0 +1,149 @@
+{
+  "timestamp": "2026-03-06T04:27:29.560Z",
+  "reason": "compaction",
+  "status": {
+    "version": "2.0",
+    "lastUpdated": "2026-03-06T04:12:58.542Z",
+    "activeFeatures": [
+      "longform",
+      "analyze"
+    ],
+    "primaryFeature": "longform",
+    "features": {
+      "longform": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-03-06T03:53:56.593Z",
+          "lastUpdated": "2026-03-06T04:12:58.542Z"
+        },
+        "lastFile": "/Users/thenopen/workspace/saas/longform/app/page.tsx"
+      },
+      "analyze": {
+        "phase": "do",
+        "phaseNumber": 3,
+        "matchRate": null,
+        "iterationCount": 0,
+        "requirements": [],
+        "documents": {},
+        "timestamps": {
+          "started": "2026-03-06T03:54:47.143Z",
+          "lastUpdated": "2026-03-06T03:54:47.143Z"
+        },
+        "lastFile": "/Users/thenopen/workspace/saas/longform/app/api/analyze/route.ts"
+      }
+    },
+    "pipeline": {
+      "currentPhase": 1,
+      "level": "Dynamic",
+      "phaseHistory": []
+    },
+    "session": {
+      "startedAt": "2026-03-06T03:30:01.589Z",
+      "onboardingCompleted": false,
+      "lastActivity": "2026-03-06T04:12:58.542Z"
+    },
+    "history": [
+      {
+        "timestamp": "2026-03-06T03:53:56.593Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T03:54:06.513Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T03:54:09.461Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T03:54:10.329Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T03:54:42.557Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T03:54:47.144Z",
+        "feature": "analyze",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T03:55:00.593Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T03:55:30.516Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T03:55:51.622Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T03:56:06.469Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T03:59:12.596Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T03:59:20.522Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T04:05:30.163Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T04:05:39.272Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T04:11:06.177Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      },
+      {
+        "timestamp": "2026-03-06T04:12:58.542Z",
+        "feature": "longform",
+        "phase": "do",
+        "action": "updated"
+      }
+    ]
+  }
+}

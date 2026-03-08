@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #7CB342;
+  --color-background-light: #F9F9F9;
+  --color-surface-light: #FFFFFF;
+  --color-border-light: #E0E0E0;
+  --color-text-main-light: #212121;
+  --color-text-muted-light: #757575;
+}
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #d1d5db;
+  border-radius: 20px;
+}
+
+details > summary {
+  list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
