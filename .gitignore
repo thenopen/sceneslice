@@ -1,32 +1,24 @@
-# SvelteKit
-.svelte-kit
-build
-dist
+# dependencies
+node_modules/
 
-# Dependencies
-node_modules
+# next.js
+.next/
+out/
+next-env.d.ts
+tsconfig.tsbuildinfo
 
-# Environment
+# env — 절대 커밋 금지 (API 키 포함)
 .env
-.env.local
-.env.production
+.env.*
+!.env.example
 
-# IDE
-.vscode
-.idea
-*.swp
-*.swo
+# tooling state
+.omc/
+.bkit/
+.playwright-mcp/
+conversation-log/
+.old-react/
 
-# OS
+# misc
 .DS_Store
-Thumbs.db
-
-# Debug
-npm-debug.log
-yarn-error.log
-
-# Vite
-.vite
-
-# Next.js (old)
-.next
+*.log

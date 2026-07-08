@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.omc
+.bkit
+.playwright-mcp
+conversation-log
+docs
+*.png
+.env
+.env.*

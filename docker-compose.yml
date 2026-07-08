@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    image: sceneslice:latest
+    container_name: sceneslice-app-1
+    ports:
+      - "3006:3000"
+    env_file:
+      - .env.local
+    restart: unless-stopped

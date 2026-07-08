@@ -39,12 +39,16 @@ export async function POST(request: NextRequest) {
     return NextResponse.json(result);
   } catch (error) {
     console.error('Analysis error:', error);
+    const message = error instanceof Error ? error.message : 'Unknown error';
+    const isAuthError = message.includes('API_KEY_INVALID') || message.includes('API key not valid');
     return NextResponse.json(
       {
-        error: '대본 분석 중 오류가 발생했습니다.',
-        details: error instanceof Error ? error.message : 'Unknown error'
+        error: isAuthError
+          ? 'Gemini API 키가 유효하지 않습니다. GEMINI_API_KEY 설정을 확인해주세요.'
+          : '대본 분석 중 오류가 발생했습니다.',
+        details: message
       },
-      { status: 500 }
+      { status: isAuthError ? 401 : 500 }
     );
   }
 }
